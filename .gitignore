@@ -1,0 +1,13 @@
+*.elf
+*.o
+*.exe
+*.asi
+*.prx
+*.sprx
+*.bin
+*.rpf
+*.pkg
+*.env
+*.key
+__pycache__/
+*avant_*
