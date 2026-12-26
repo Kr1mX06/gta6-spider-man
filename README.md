@@ -6,7 +6,7 @@ Plugin de Krimo pour le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-cha
 
 *Simulation calculée sur PC, pas une image du jeu.*
 
-**Version 17** : posée sur la PS5 le 25/12/2026, essai en jeu à confirmer. Dernier aperçu des mouvements : [apercu_plane_v17.mp4](apercus/apercu_plane_v17.mp4).
+**Version 17** : 25/12/2026. Toujours en cours, évolution dans le [JOURNAL](JOURNAL.md). Dernier aperçu des mouvements : [apercu_plane_v17.mp4](apercus/apercu_plane_v17.mp4).
 
 | Touche | Effet |
 |---|---|
@@ -25,7 +25,7 @@ Tant que Toile tourne, L2 et R2 ne servent qu'à elle. Coupe Toile pour retrouve
 
 ## Installer
 
-Le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) version 17 contient déjà la partie Toile : rien à ajouter, il suffit du plugin et du fichier de poses. `sources/` en est la copie.
+Le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) version 17 ou plus contient déjà la partie Toile : rien à ajouter, il suffit du plugin et du fichier de poses. `sources/` en est la copie.
 La version 8 et son correctif pour l'ancien menu restent dans l'historique de ce dépôt.
 
 Les poses se fabriquent avec `sources/tools/toile_poses.py`, à partir du fichier de danses du menu. Ce fichier n'est pas ici.
