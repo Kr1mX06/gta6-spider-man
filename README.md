@@ -1,39 +1,33 @@
 # Toile : Spider-Man dans GTA VI (PS5)
 
-Plugin de Krimo pour le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) : balancement, crochets sur les murs, saltos.
+Plugin de Krimo pour le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) : balancement, crochets sur les murs, course sur les murs, saltos.
 
 ![Vol simulé, version 8](apercus/vol_simule_v8.gif)
 
 *Simulation calculée sur PC, pas une image du jeu.*
 
-**Version 8** : installée et essayée en jeu par Krimo le 24/12/2026. La version 9 est en cours et n'est pas encore ici.
+**Version 17** : posée sur la PS5 le 25/12/2026, essai en jeu à confirmer. Dernier aperçu des mouvements : [apercu_plane_v17.mp4](apercus/apercu_plane_v17.mp4).
 
 | Touche | Effet |
 |---|---|
-| R2, sans arme | lance une toile sur le crochet affiché |
+| R2 / L2 | toile de la main droite / gauche, sur le crochet affiché |
 | Croix | lâcher, puis salto |
 | Stick en arrière + Croix | saut arrière |
+| Au mur | il grimpe ; stick bas : tenir ou descendre ; Croix : sauter |
+
+Tant que Toile tourne, L2 et R2 ne servent qu'à elle. Coupe Toile pour retrouver tes armes.
 
 | Dossier | Contenu |
 |---|---|
 | `plugin/toile.lua` | le plugin, à mettre dans `/data/krm/plugins/` |
-| `plugin/anciennes/` | versions 4 à 7 |
-| `sources/` | fichiers ajoutés au menu : physique, crochets, poses, bancs d'essai |
-| `menu-toile-v8.patch` | changements dans les fichiers du menu |
+| `plugin/anciennes/` | versions 4 à 16 (ce qui change : en tête de `toile.lua`) |
+| `sources/` | partie Toile du menu : physique, fil, crochets, poses, bancs d'essai |
 
-## Ajouter Toile au menu
+## Installer
 
-Avec les trois dépôts côte à côte, dans Git Bash :
+Le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) version 17 contient déjà la partie Toile : rien à ajouter, il suffit du plugin et du fichier de poses. `sources/` en est la copie.
+La version 8 et son correctif pour l'ancien menu restent dans l'historique de ce dépôt.
 
-```sh
-cd gta6-menu-champion
-patch --binary -p1 -d krm-menu < ../gta6-vehicules/menu/vraies.patch
-cp -r ../gta6-spider-man/sources/. krm-menu/
-git apply ../gta6-spider-man/menu-toile-v8.patch
-```
-
-Puis compiler le menu (voir son README). Vérifié : redonne la version posée sur la PS5 (`a9372772`), au numéro de compilation près.
-
-Les 14 poses se fabriquent avec `sources/tools/toile_poses.py`, à partir du fichier de danses du menu. Ce fichier n'est pas ici.
+Les poses se fabriquent avec `sources/tools/toile_poses.py`, à partir du fichier de danses du menu. Ce fichier n'est pas ici.
 
 Auteurs : [CREDITS.md](CREDITS.md)

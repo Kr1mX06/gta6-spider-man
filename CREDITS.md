@@ -13,6 +13,6 @@ Autres auteurs du menu : [CREDITS du menu CHAMPION](https://github.com/Kr1mX06/g
 
 ## Inspirations et marques
 
-Mouvements redessinés d'après des vidéos de Fortnite (Epic Games). Spider-Man : Marvel. GTA : Rockstar Games. Projet de fan, sans lien avec eux.
+Mouvements redessinés en regardant des vidéos : Fortnite (Epic Games), mods Spider-Man de **JulioNIB** (GTA V et IV) et de **J16D** (GTA San Andreas). Aucun fichier repris. Spider-Man : Marvel. GTA : Rockstar Games. Projet de fan, sans lien avec eux.
 
 Un oubli ou une erreur : dis-le, ce sera corrigé.
