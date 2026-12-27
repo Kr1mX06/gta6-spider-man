@@ -1,5 +1,7 @@
 # Crédits
 
+Ce qui est à moi et ce qui est aux autres : [ORIGINE.md](ORIGINE.md).
+
 **Krimo (rimka_06510, GitHub Kr1mX06)** : l'idée, les choix de mouvements, les réglages et les essais en jeu.
 
 | Auteur | Pour | Licence |
