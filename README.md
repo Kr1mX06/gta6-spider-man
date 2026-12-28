@@ -1,5 +1,7 @@
 # Toile : Spider-Man dans GTA VI (PS5)
 
+**English:** Toile is Krimo's Spider-Man plugin for GTA VI on a jailbroken PS5: web swinging, wall crawling and running, flips. It runs inside the CHAMPION menu. Work in progress, documentation in French.
+
 Plugin de Krimo pour le [menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion) : balancement, crochets sur les murs, course sur les murs, saltos.
 
 ![Vol simulé, version 8](apercus/vol_simule_v8.gif)
