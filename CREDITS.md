@@ -1,20 +1,12 @@
 # Crédits
 
-Ce qui est à moi et ce qui est aux autres : [ORIGINE.md](ORIGINE.md).
+**Toile : Rim-K06510** (Krimo, [Kr1mX06](https://github.com/Kr1mX06)). Licence [MIT](LICENSE) : réutilisation libre, en gardant son nom.
 
-**Krimo (rimka_06510, GitHub Kr1mX06)** : l'idée, les choix de mouvements, les réglages et les essais en jeu.
+La licence MIT ne couvre pas ce qui vient des autres :
 
-| Auteur | Pour | Licence |
-|---|---|---|
-| skicarver522 et VI Emotes Contributors | [VI Emotes](https://github.com/skicarver522/VI-Emotes) : le moteur qui joue les poses en vient | MIT, `licences/` |
-| Lua.org, PUC-Rio | Lua 5.4.9, qui fait tourner le plugin | MIT |
-| ragetools | [vi-natives](https://github.com/ragetools/vi-natives) : noms des fonctions du jeu | aucune indiquée |
-| Auteur inconnu | vidéo « GTA6 Spiderman mod vs Marvel Spiderman 2 », modèle pour les mouvements. Rien n'en est copié ici | |
+- skicarver522, [VI Emotes](https://github.com/skicarver522/VI-Emotes) (MIT, `licences/`) : moteur des poses
+- Lua.org, PUC-Rio (MIT) : Lua
+- ragetools, [vi-natives](https://github.com/ragetools/vi-natives) : noms des fonctions du jeu
+- Mouvements redessinés d'après des vidéos : mods de JulioNIB et J16D, Fortnite. Aucun fichier repris
 
-Autres auteurs du menu : [CREDITS du menu CHAMPION](https://github.com/Kr1mX06/gta6-menu-champion/blob/main/CREDITS.md).
-
-## Inspirations et marques
-
-Mouvements redessinés en regardant des vidéos : Fortnite (Epic Games), mods Spider-Man de **JulioNIB** (GTA V et IV) et de **J16D** (GTA San Andreas). Aucun fichier repris. Spider-Man : Marvel. GTA : Rockstar Games. Projet de fan, sans lien avec eux.
-
-Un oubli ou une erreur : dis-le, ce sera corrigé.
+Marques et jeux : à leurs propriétaires. Projet de fan, sans lien avec eux.

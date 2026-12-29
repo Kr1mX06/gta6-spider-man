@@ -32,4 +32,4 @@ La version 8 et son correctif pour l'ancien menu restent dans l'historique de ce
 
 Les poses se fabriquent avec `sources/tools/toile_poses.py`, à partir du fichier de danses du menu. Ce fichier n'est pas ici.
 
-À moi, aux autres : [ORIGINE.md](ORIGINE.md) · Auteurs : [CREDITS.md](CREDITS.md)
+Licence [MIT](LICENSE) sur mon travail : garde mon nom, Rim-K06510. Le reste : [CREDITS.md](CREDITS.md)
